@@ -55,7 +55,7 @@ npm run dev
 
 ## Known limitations
 - **Cold starts on free hosting:** Because Render spins down free instances after 15 minutes of inactivity, the first code run or login after a break takes ~45 seconds before the server responds.
-- **Language support:** Currently supports [JavaScript / Python / C++ / Java] — adding multi-language boilerplate templates is next on the list.
+- **Language support:** Currently supports [JavaScript / Python / Java] — adding multi-language boilerplate templates is next on the list.
 - **No live contests yet:** Problems are self-paced; timed mock contests and leaderboards are planned for a future update.
 
 ## Why I built this
