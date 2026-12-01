@@ -4,12 +4,10 @@ A full-stack Data Structures and Algorithms practice platform built to help deve
 
 Built solo by Punam Behera.
 
-## Live links
-- **App:** https://vercel.app
-- **Backend API:** https://your-backend-url.onrender.com
+## Live link
+- https://dsaplatform-kgu23d0sk-nextgen-platform.vercel.app
 
-*Note: the backend is hosted on Render's free tier, so the very first request after a period of inactivity can take 30–60 seconds to wake up. Everything after that is fast.*
-
+*Note: you have to signin vercel i am trying to solve this problem*
 ## Demo accounts
 
 | Role | Email | Password |
